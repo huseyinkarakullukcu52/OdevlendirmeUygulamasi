@@ -16,6 +16,15 @@ namespace OdevlendirmeUygulamasi.Controllers
         {
             return View();
         }
+        public IActionResult Hakkimizda()
+        {
+            return View();
+        }
+
+        public IActionResult Iletisim()
+        {
+            return View();
+        }
 
     }
 }
